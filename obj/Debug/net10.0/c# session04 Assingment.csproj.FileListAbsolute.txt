@@ -1,0 +1,16 @@
+C:\Users\Ahmed Emad\source\repos\c# session04 Assingment\c# session04 Assingment\bin\Debug\net10.0\c# session04 Assingment.exe
+C:\Users\Ahmed Emad\source\repos\c# session04 Assingment\c# session04 Assingment\bin\Debug\net10.0\c# session04 Assingment.deps.json
+C:\Users\Ahmed Emad\source\repos\c# session04 Assingment\c# session04 Assingment\bin\Debug\net10.0\c# session04 Assingment.runtimeconfig.json
+C:\Users\Ahmed Emad\source\repos\c# session04 Assingment\c# session04 Assingment\bin\Debug\net10.0\c# session04 Assingment.runtimeconfig.dev.json
+C:\Users\Ahmed Emad\source\repos\c# session04 Assingment\c# session04 Assingment\bin\Debug\net10.0\c# session04 Assingment.dll
+C:\Users\Ahmed Emad\source\repos\c# session04 Assingment\c# session04 Assingment\bin\Debug\net10.0\c# session04 Assingment.pdb
+C:\Users\Ahmed Emad\source\repos\c# session04 Assingment\c# session04 Assingment\obj\Debug\net10.0\c# session04 Assingment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ahmed Emad\source\repos\c# session04 Assingment\c# session04 Assingment\obj\Debug\net10.0\c# session04 Assingment.AssemblyInfoInputs.cache
+C:\Users\Ahmed Emad\source\repos\c# session04 Assingment\c# session04 Assingment\obj\Debug\net10.0\c# session04 Assingment.AssemblyInfo.cs
+C:\Users\Ahmed Emad\source\repos\c# session04 Assingment\c# session04 Assingment\obj\Debug\net10.0\c# session04 Assingment.csproj.CoreCompileInputs.cache
+C:\Users\Ahmed Emad\source\repos\c# session04 Assingment\c# session04 Assingment\obj\Debug\net10.0\c# session04 Assingment.dll
+C:\Users\Ahmed Emad\source\repos\c# session04 Assingment\c# session04 Assingment\obj\Debug\net10.0\refint\c# session04 Assingment.dll
+C:\Users\Ahmed Emad\source\repos\c# session04 Assingment\c# session04 Assingment\obj\Debug\net10.0\c# session04 Assingment.pdb
+C:\Users\Ahmed Emad\source\repos\c# session04 Assingment\c# session04 Assingment\obj\Debug\net10.0\c# session04 Assingment.genruntimeconfig.cache
+C:\Users\Ahmed Emad\source\repos\c# session04 Assingment\c# session04 Assingment\obj\Debug\net10.0\ref\c# session04 Assingment.dll
+C:\Users\Ahmed Emad\source\repos\c# session04 Assingment\c# session04 Assingment\obj\Debug\net10.0\c# sessi.636FBF18.Up2Date
